@@ -4,17 +4,17 @@ Videos can be specified as preview videos for each game. They are defined in the
 
 Example
 
-`video { 
+`video { `
 
-  position = { 165, 40 } 
+`  position = { 165, 40 } `
 
-  dimensions = { 110, 133 } 
+`  dimensions = { 110, 133 } `
 
-  video_volume = -6000 
+`  video_volume = -6000 `
 
-  video_orientation = 0 
+`  video_orientation = 0 `
 
-}`
+`}`
 
 Parameters:
 
